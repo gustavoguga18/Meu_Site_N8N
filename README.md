@@ -6,13 +6,13 @@ Projeto de chatbot criado com **n8n Cloud**, utilizando Webhooks, automações e
 
 Acesse o projeto:
 
-:contentReference[oaicite:0]{index=0}
+https://gustavo-barbosa16042025.app.n8n.cloud/webhook/c344a67c-b1ce-4d3e-b4f2-62812b1f1deb/chat
 
 ---
 
 # 📌 Sobre o Projeto
 
-Este projeto foi desenvolvido utilizando a plataforma :contentReference[oaicite:1]{index=1} para criação de automações inteligentes e integração de chatbot via webhook.
+Este projeto foi desenvolvido utilizando a plataforma N8N para criação de automações inteligentes e integração de chatbot via webhook.
 
 O sistema permite:
 
@@ -37,7 +37,7 @@ O sistema permite:
 
 # ⚙️ Como Funciona
 
-O projeto utiliza o sistema de **Webhook + Chat Trigger** do n8n para receber mensagens e processar respostas automaticamente. :contentReference[oaicite:2]{index=2}
+O projeto utiliza o sistema de **Webhook + Chat Trigger** do n8n para receber mensagens e processar respostas automaticamente.
 
 Fluxo básico:
 
